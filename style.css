@@ -1,0 +1,574 @@
+ * {
+      margin: 0;
+      padding: 0;
+    }
+    .header{
+      background-color: white;
+      position: sticky  ;
+      top: 0px;
+      left: 0px;
+      right: 0px;
+    }
+    
+     .logo{
+        margin: 10px ;
+        margin-left: 50px;   
+         }
+         .search{
+            border: 1px solid black;
+            color: rgb(151, 150, 150);
+            border-radius: 5px;
+            height:40px ;
+            width: 35%; 
+             
+            margin: auto;  
+            margin-right: 40px;
+            margin-left: 28px;
+            
+            font-size: 15px;
+            
+         }
+         .search i{
+            
+            color: rgb(151, 150, 150);
+            padding: 10px;
+            font-size: 23px;
+        }
+
+        .search input{
+          border: none;
+          width: 479px;
+    height: 30px;
+    font-size: 17px;
+        }
+        .button{
+            
+           
+            margin: 13px;
+            margin-left: 2px;
+
+        }
+        .button button{         
+            color: rgb(96, 96, 96);
+             background-color: white;
+            border-color: white;
+            border-bottom: solid white;  
+            font-size: 15px;
+            align-items: center;
+            padding: 13px;
+            margin-left: 10px;
+        }
+        .login{
+             background-color: white;
+              margin: auto;
+              margin-left: 10px ;
+        }
+        .login i:hover{
+          color: rgb(159, 32, 137);
+          border-bottom: 3px solid rgb(159, 32, 137);
+        }
+        .login button{
+            background-color: white;
+            border: 0px;
+        }
+        .login i{
+           
+            color: rgb(151, 150, 150);
+            padding: 10px;
+            font-size: 23px;
+            margin-left: 62px;
+           
+            
+        }
+
+         .logo-search-button-login{
+            display: flex;
+            
+         }
+         .menu{
+            background-color: white;
+            color:  rgb(55, 55, 55);
+            font-size: 15px;
+            padding: 15px 50px 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            
+         } 
+         .menu h4:hover{
+          color: rgb(159, 32, 137);
+          border-bottom: 3px solid rgb(159, 32, 137);
+
+         }
+
+
+
+
+         .box{
+            background-image: url("https://i.pinimg.com/736x/0d/45/6c/0d456c676376891b8b617af0bc0e9be8.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+           height: 400px;
+           display: flex;
+         }
+          .img1{
+            margin-top: 60px ;
+            margin-left: 830px;
+            
+
+         }
+          .img1 h3{
+           
+            margin-left:-60px ;
+            
+         }
+         
+          .button1 { 
+           margin: 80px;
+           margin-left: 100px;
+            
+           
+         }
+         .button1 button{
+            padding:12px 33px;
+            background-color: white;
+            font-size: 30px;
+            border: 0px ;
+             border-radius: 10px;
+             color: rgb(97, 27, 52);
+
+            
+         }
+         .img1-button1{
+            display: flex;
+            justify-content: space-between;
+         }
+
+         .bg {
+            background-color: rgb(253, 238, 250);
+            padding:10px ;
+            margin: 0px;
+
+         }
+         .policy{
+            background-color: white;
+            color: rgb(46, 46, 46);
+            margin: 10px ;
+            border: 1px solid palevioletred;
+            border-radius: 5px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+           
+         }
+         .policy b{
+           padding-left: 5px;
+           padding-right: 30px;
+            border-right: 2px solid rgb(198, 164, 164) ;
+         }
+        .policy img{
+            padding-left: 20px;
+        }
+        .policy strong{
+            border: none;
+        }
+        .img{
+            background-color: white;
+            color: black;
+            
+            display: flex;
+            justify-content: space-between;
+            padding: 50px 30px 50px 5px;
+
+        }
+         .box1{
+            background-color:rgb(253, 238, 250); 
+            border-radius: 80px 80px 10px 10px; 
+            height: 120px;
+            width: 150px;   
+            display: flex;  
+            
+              margin-left:35px ;
+         }
+         .box1 img{
+            width: 139px;
+            height: 134px;
+            margin-top: -17px;
+            margin-left: 20px;
+            
+            
+            
+          
+         }
+          .box2{
+            background-color:rgb(253, 238, 250); 
+            border-radius: 80px 80px 10px 10px; 
+            height: 120px;
+            width: 150px;   
+            display: flex;  
+            
+              margin-left:70px ;
+         }
+         .box2 img{
+            width: 139px;
+            height: 134px;
+            margin-top: -17px;
+            margin-left: 30px;
+            
+          
+         }
+          .box3{
+            background-color:rgb(253, 238, 250); 
+            border-radius: 80px 80px 10px 10px; 
+            height: 120px;
+            width: 150px;   
+            display: flex;  
+            
+              margin-left:53px ;
+         }
+         .box3 img{
+            width: 139px;
+            height: 134px;
+            margin-top: -15px;
+            
+          
+         }
+          .box4{
+            background-color:rgb(253, 238, 250); 
+            border-radius: 80px 80px 10px 10px; 
+            height: 120px;
+            width: 150px;   
+            display: flex;  
+            
+              margin-left:48px ;
+         }
+         .box4 img{
+            width: 139px;
+            height: 134px;
+            margin-top: -17px;
+            margin-left: 10px;
+            
+          
+         }
+          .box5{
+            background-color:rgb(253, 238, 250); 
+            border-radius: 80px 80px 10px 10px; 
+            height: 120px;
+            width: 150px;   
+            display: flex;  
+            
+              margin-left:40px ;
+         }
+         .box5 img{
+            width: 139px;
+            height: 134px;
+            margin-top: -17px;
+            
+            
+          
+         }
+          .box6{
+            background-color:rgb(253, 238, 250); 
+            border-radius: 80px 80px 10px 10px; 
+            height: 120px;
+            width: 150px;   
+            display: flex;  
+            
+              margin-left:41px ;
+         }
+         .box6 img{
+            width: 139px;
+            height: 134px;
+            margin-top: 10px;
+            margin-left: 27px;
+          
+         }
+          .box7{
+            background-color:rgb(253, 238, 250); 
+            border-radius: 80px 80px 10px 10px; 
+            height: 120px;
+            width: 150px;   
+            display: flex;  
+            
+              margin-left:55px ;
+         }
+         .box7 img{
+            width: 139px;
+            height: 134px;
+            margin-top: -17px;
+            margin-left: 10px;
+            
+          
+         }
+          .box8{
+            background-color:rgb(253, 238, 250); 
+            border-radius: 80px 80px 10px 10px; 
+            height: 120px;
+            width: 150px;   
+            display: flex;  
+            
+              margin-left:40px ;
+         }
+         .box8 img{
+            width: 139px;
+            height: 134px;
+            margin-top: 0px;
+            
+          
+         }
+         .img2 {
+            background-image: url("https://images.meesho.com/images/marketing/1744698265981.webp");
+            background-repeat: no-repeat;
+            background-size: cover;
+           height: 600px;
+           display: flex;
+         }
+         .img21 button {
+            background-color: rgb(63, 31, 17);
+            border: 1px solid rgb(255, 209, 130) ;
+            color: rgb(255, 209, 130);
+            font-weight: 500;
+            padding: 11px 41px 13px;
+            border-radius: 8px;
+            font-size: 32px;
+            margin-top: 486px;
+            margin-left: 196px;
+         }
+         .img22{
+            background: none;
+            border: 3px solid rgb(255, 209, 130) ;
+             color: rgb(255, 209, 130);
+            border-radius: 80px 80px 10px 10px  ;
+            height: 175px;
+            width: 154px;
+            margin-top: 92px;
+            margin-left: 560px;
+         }
+         .img22 img{
+            margin-top: -36px;
+            margin-left: -2px;
+           width: 160px;
+            height: 200px;
+         }
+         .img23{
+            background: none;
+            border: 3px solid rgb(255, 209, 130) ;
+             color: rgb(255, 209, 130);
+            border-radius: 80px 80px 10px 10px  ;
+            height: 175px;
+            width: 154px;
+             margin-top: 357px;
+            margin-left: -159px;
+         }
+         .img23 img{
+            margin-top: -36px;
+            margin-left: -30px;
+           width: 200px;
+            height: 200px;
+         }
+         .img24{
+            background: none;
+            border: 3px solid rgb(255, 209, 130) ;
+             color: rgb(255, 209, 130);
+            border-radius: 80px 80px 10px 10px  ;
+            height: 174px;
+            width: 154px;
+             margin-top: 92px;
+            margin-left: 63px;
+         }
+         .img24 img{
+            margin-top: -36px;
+            margin-left: -30px;
+           width: 200px;
+            height: 200px;
+         }
+         .img25{
+            background: none;
+            border: 3px solid rgb(255, 209, 130) ;
+             color: rgb(255, 209, 130);
+            border-radius: 80px 80px 10px 10px  ;
+            height: 174px;
+            width: 154px;
+             margin-top: 357px;
+            margin-left: -157px;
+         }
+         .img25 img{
+            margin-top: -39px;
+            margin-left: -23px;
+           width: 200px;
+            height: 200px;
+         }
+         .org{
+            background: white;
+            color: rgb(53, 53, 67);
+            font-size: 32px;
+            margin: 63px 10px 10px 53px ;
+         }
+         .viw{
+            color: rgb(159, 32, 137);
+    font-size: 30px;
+    margin: 64px 52px 10px 53px ;
+
+         }
+         .viw:hover{
+          border-bottom: 3px solid rgb(159, 32, 137);
+         }
+         .org1{
+            display: flex;
+            justify-content: space-between;
+         }
+          .box31{
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 53px 20px 53px  ;
+            
+        }
+       
+        .box32{
+            background-color: white;
+            border: 1px solid gray;
+            border-radius: 15px;
+            height: 290px;
+            width: 215px;
+           
+        }
+       .box33{
+            background-color: blue;
+            color: white;
+            font-size: 25px;
+            border-radius:0px 0px 15px 15px;
+            text-align: center;
+            padding: 15px 10px 15px 0px;
+           
+           
+        }
+        .box32 img{
+            height: 202px;
+            width: 216px;
+            display: flex;
+            padding: 20px 10px 10px 20px ;
+            margin-left: -21px;
+        }
+
+ .brand-lane {
+    width: 100%;
+    background-color: #f3e6ff;
+    padding: 20px 0;
+  }
+
+  .brand-box {
+    display: inline-block;
+    width: 150px;
+    height: 100px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin: 0 10px;
+    vertical-align: middle;
+   padding-left: 50px;
+  }
+
+  .brand-box img {
+    max-width: 80%;
+    max-height: 70%;
+    
+    margin-top: 15px;
+  }
+
+          .img30 {
+            background-image: url("https://images.meesho.com/images/marketing/1760597171017.webp");
+            background-repeat: no-repeat;
+            background-size: cover;
+            display: flex;
+            height: 420px;
+    }
+    .img31 button{
+        padding: 10px 20px;
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    color: rgb(88, 10, 70);
+    font-size: 34px;
+    font-weight: 600;
+    
+    margin: 290px 15px 64px 41px;
+    
+    }
+    .img32{
+            background-color:  rgb(255 230 187);
+            border: 3px solid rgb(255, 157, 0) ;
+             box-shadow: rgb(255, 157, 0) 9px 9px 0px 0px ;
+            border-radius:15px  ;
+            height: 220px;
+            width: 165px;
+            margin: 80px -108px 10px 185px;
+            display: flex;
+         }
+        .img32 img {
+            height: 270px;
+            width: 163px ;
+            margin-left: 0px;
+            margin-top: -50px;
+        }
+        .hed{
+            background-color: white;
+            margin: 35px;
+            font-size: 50px;
+        }
+        .product-box {
+    width: 200px;
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 36px;
+    margin: 12px;
+    text-align: left;
+    display: inline-block;
+    vertical-align: top;
+    border-radius: 10px;
+    
+  }
+
+  .product-box img {
+    width: 100%;
+    height: 300px;
+  }
+
+  .product-title {
+    font-size: 15px;
+    font-weight: bold;
+    margin: 8px 0 5px;
+  }
+
+  .product-price {
+    color: #000;
+    font-weight: bold;
+  }
+
+  .old-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 13px;
+  }
+
+  .discount {
+    color: green;
+    font-size: 13px;
+  }
+
+  .delivery {
+    background-color: #f0f0f0;
+    padding: 3px 6px;
+    font-size: 12px;
+    display: inline-block;
+    margin-top: 5px;
+  }
+
+  .rating {
+    background-color: #3bb54a;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 12px; 
+    display: inline-block;
+    margin-top: 5px;
+  }    
